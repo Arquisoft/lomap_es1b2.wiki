@@ -1,13 +1,11 @@
-- __Date__
-: 04/04/2023, 09:00
-
-- __Location__
-: Laboratory L15, School of Computer Engineering
-
-- __Participants__
-:
-- [x] Pablo Calvo Gamonal (UO276220)
-- [x] Pablo García-Ovies Pérez (UO265314)
+> - __Date__
+> : 04/04/2023, 09:00
+> - __Location__
+> : Laboratory L15, School of Computer Engineering
+> - __Participants__
+> :
+> - [x] Pablo Calvo Gamonal (UO276220)
+> - [x] Pablo García-Ovies Pérez (UO265314)
 
 ___
 
