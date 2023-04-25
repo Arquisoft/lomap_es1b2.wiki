@@ -13,8 +13,8 @@
 - [21/03/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-10-(21-03-2023))
 - [25/03/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-11-(25-03-2023))
 - [28/03/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-12-(28-03-2023))
-- [11/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-13-(04-04-2023))
-- [18/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-14-(11-04-2023))
+- [11/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-13-(11-04-2023))
+- [18/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-14-(18-04-2023))
 - [25/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-15-(25-04-2022))
 
 ___
