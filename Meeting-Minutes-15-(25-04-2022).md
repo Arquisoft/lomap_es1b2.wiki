@@ -13,7 +13,7 @@ ___
 
 ## Decisions Made
 - Eliminate some public functionality.
-
+- Keep the user's session
 
 ## Next Tasks
 - Solve some bugs that have been recently found.
