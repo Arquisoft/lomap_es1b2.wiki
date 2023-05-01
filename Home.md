@@ -20,8 +20,9 @@
 ___
 
 ## 🗄 ADRs (Architecture decision records):
-- [ADR #1: Front end JavaScript library](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%231:-Front-end-JavaScript-library)
-- [ADR #2: Backend Programming Language](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%232:-Backend-Programming-Language)
-- [ADR #3: Database](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%233:-Database)
-- [ADR #4: Backend framework](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%234:-Backend-framework)
-- [ADR #5: REST API](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%235:-REST-API)
+- [ADR #1: Front end JavaScript library](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%231:-Front-end-JavaScript-library) ✅ 
+- [ADR #2: Backend Programming Language](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%232:-Backend-Programming-Language) ✅
+- [ADR #3: Database](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%233:-Database) ❌ 
+- [ADR #4: Backend framework](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%234:-Backend-framework) ❌ 
+- [ADR #5: REST API](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%235:-REST-API) ❌ 
+- [ADR #6: REST API AND CENTRALICED DATABASE](https://github.com/Arquisoft/lomap_es1b2/wiki/ADR-%236:-REST-API-REVIEW-AND-CENTRALICED-DATABASE) ✅ 
