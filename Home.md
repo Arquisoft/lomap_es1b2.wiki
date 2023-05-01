@@ -16,6 +16,7 @@
 - [11/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-13-(11-04-2023))
 - [18/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-14-(18-04-2023))
 - [25/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-15-(25-04-2022))
+- [29/04/2023](https://github.com/Arquisoft/lomap_es1b2/wiki/Meeting-Minutes-16-(29-04-2023))
 
 ___
 
